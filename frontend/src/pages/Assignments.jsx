@@ -438,7 +438,7 @@ export default function Assignments() {
                                                             <Paperclip size={16} />
 
                                                             <a
-                                                                href={`http://localhost:5000${submission.file_path}`}
+                                                                href={`${import.meta.env.VITE_API_URL.replace(/\/api\/?$/, '')}${submission.file_path}`}
                                                                 target="_blank"
                                                                 rel="noreferrer"
                                                                 download

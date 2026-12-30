@@ -1,6 +1,6 @@
 # LearnSpace – Smart Learning Platform
 
-Live Demo: https://learnspace-frontend-rfw6.onrender.com
+
 
 ### An Integrated Digital Learning and Classroom Management Platform
 
